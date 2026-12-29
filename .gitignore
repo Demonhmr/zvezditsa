@@ -1,0 +1,16 @@
+# Environment (BOT_TOKEN — никогда не коммитить)
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# База Звездицы
+storage/
+*.db
+
+# ключ polza.ai (LLM)
+plati_key*.txt
